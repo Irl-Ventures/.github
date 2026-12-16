@@ -44,8 +44,6 @@ IRL Society brings people together at events. Inreel Media helps brands tell the
 
 ![A cinema camera rig with a mounted light](https://images.unsplash.com/photo-1792409279615-eaa3a880c0f6?fit=crop&w=1100&h=470&q=85)
 
-*Illustrative photo by [@the_bhullar on Unsplash](https://unsplash.com/photos/cinema-camera-with-mounted-led-light-j7GbQOQ6aAk).*
-
 - **Creative direction and storytelling:** Shape the message, visual direction and story behind a brand or campaign.
 - **Cinematic production:** Turn that direction into films and other high-end visual content.
 - **Campaigns and distribution:** Reach audiences through digital marketing, advertising and creator campaigns.
